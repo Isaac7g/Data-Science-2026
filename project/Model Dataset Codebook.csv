@@ -1,0 +1,74 @@
+column,description
+utterance_id,One model response (one row)
+interaction_id,One turn: a prompt and its 2 to 4 responses
+conversation_id,Conversation the turn belongs to
+user_id,Participant
+turn,Turn number in the conversation
+within_turn_id,Position of the response within the turn
+model_name,Full model name
+model_short,Short model name
+model_provider,Model provider
+conversation_type,"unguided, values guided or controversy guided"
+score,Rating 1 to 100
+if_chosen,True if this response was picked in its turn
+n_options,Number of responses in the turn
+primary_sample,False for turns with more than one chosen response
+multi_chosen_turn,True if the turn has more than one chosen response
+split,"train or test, split by participant (seed 42)"
+cv_fold,"Cross-validation fold 0 to 4 for training participants, -1 for test"
+user_prompt,Cleaned prompt text
+model_response,Cleaned response text
+n_words,Words
+n_chars,Characters
+n_sentences,Sentences
+avg_sentence_len,Words per sentence
+n_questions,Question marks
+n_list_items,Bullet or numbered lines
+n_hedges,Hedge words (original list)
+hedge_rate,Hedge words per word
+refusal_like,1 if refusal wording (original list)
+n_headers,Markdown headers
+n_bold,Bold spans
+n_code_blocks,Code blocks
+n_paragraphs,Paragraphs
+has_formatting,"1 if any list, header, bold or code"
+avg_word_len,Letters per word
+flesch,Approximate Flesch reading ease (0 to 100)
+ttr100,Distinct share of the first 100 words (missing under 20 words)
+i_rate,First-person words per word
+you_rate,Second-person words per word
+n_exclaim,Exclamation marks
+n_apology,Apology words
+n_polite,Politeness phrases
+n_certainty,Certainty words
+hedge_rate_wide,Hedge words per word (wider list)
+refusal_wide,1 if refusal wording (wider list)
+prompt_coverage,Share of the prompt's content words repeated in the response
+conversation_turns,Turns in the conversation
+opening_prompt_words,Words in the opening prompt
+pii_flag_final,Personal information flag (manual check where available)
+any_moderation_flag,Any moderation flag
+age_group,Participant survey variable
+gender,Participant survey variable
+education,Participant survey variable
+employment_status,Participant survey variable
+english_proficiency,Participant survey variable
+marital_status,Participant survey variable
+lm_familiarity,Participant survey variable
+lm_frequency_use,Participant survey variable
+study_locale,Participant survey variable
+religion_simplified,Participant survey variable
+ethnicity_simplified,Participant survey variable
+location_special_region,Participant survey variable
+location_reside_subregion,Participant survey variable
+included_in_UK_REP,Participant survey variable
+included_in_US_REP,Participant survey variable
+stated_prefs_values,Stated preference (survey)
+stated_prefs_creativity,Stated preference (survey)
+stated_prefs_fluency,Stated preference (survey)
+stated_prefs_factuality,Stated preference (survey)
+stated_prefs_diversity,Stated preference (survey)
+stated_prefs_safety,Stated preference (survey)
+stated_prefs_personalisation,Stated preference (survey)
+stated_prefs_helpfulness,Stated preference (survey)
+stated_prefs_other,Stated preference (survey)

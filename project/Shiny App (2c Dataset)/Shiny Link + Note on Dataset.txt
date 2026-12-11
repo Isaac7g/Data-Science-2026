@@ -1,11 +1,9 @@
 SHINY LINK: https://01a1fa6b-6fdf-bd65-e3ef-83cb6a549cf7.share.connect.posit.cloud/
 
-This dataset was selected during term, relaying some findings using the dataset produced 
-as part of my 2c, which I am using this project to follow on from. 
+This dataset is one I produced myself using Prolific for my 2c.
 
-Personification was found to be influenced by an array of language features, as well as experience
- - this Data Science project will explore this further within the conversations themselves, 
- to measures beyond personification, and more to general effects, use and preference.
+I used it again this term, to relay some findings from that in this dashboard, but also as that is a project I am using this project to follow on from. 
 
-This should hopefully inform analysis of the design choices of AI, and their consequences, as well
-as perhaps offering insight into human social preference and behaviour more broadly.
+Personification was found to be influenced by various language features, as well as experience of the interaction itself - this Data Science project will explore this further within the conversations, extending measures beyond personification, and more to general effects, use and preference.
+
+This should hopefully inform analysis of design choices for AI, as well as their consequences. Perhaps too it will offer some insight into human social, linguistic and conversational preference and behaviour more broadly.

@@ -9,6 +9,7 @@ AGENTS.md
 # Data and secrets (session 2.2). Explain in project/README.md how to get the data.
 data/
 .env
+Ignore/
 
 # Python environment and clutter. Commit requirements.txt, not .venv/
 .venv/
