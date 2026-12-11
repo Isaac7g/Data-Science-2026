@@ -8,3 +8,4 @@ jinja2
 requests
 ipykernel
 plotly
+huggingface_hub #If needed to import dataset files from huggingface. Otherwise the dataset files are provided in 'PRISM Dataset'.
